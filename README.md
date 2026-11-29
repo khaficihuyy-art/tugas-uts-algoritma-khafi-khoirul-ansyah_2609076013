@@ -38,5 +38,6 @@ Berikut langkah-langkah algoritma program `RankingSimpel`:
 ---
 
 ## 3. Flowchart
-![Flowchart RankingSimpel](./Diagram Tanpa Judul.drawio (20).png)
+<img width="857" height="1022" alt="Diagram Tanpa Judul drawio (20)" src="https://github.com/user-attachments/assets/3358adb0-f9fb-4145-80b7-885d80a2fa8a" />
+
 
