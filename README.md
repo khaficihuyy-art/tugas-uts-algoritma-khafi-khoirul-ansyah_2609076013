@@ -38,6 +38,5 @@ Berikut langkah-langkah algoritma program `RankingSimpel`:
 ---
 
 ## 3. Flowchart
+![Flowchart RankingSimpel](./Diagram Tanpa Judul.drawio (20).png)
 
-```mermaid
-<img width="857" height="1022" alt="Diagram Tanpa Judul drawio (20)" src="https://github.com/user-attachments/assets/784ec48e-9d23-4d32-9a75-92175de1a36a" />
